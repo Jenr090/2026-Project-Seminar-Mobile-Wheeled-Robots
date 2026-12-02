@@ -1,0 +1,214 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "../protos/TurtleBot3Burger.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/devices/robotis/protos/RobotisLds01.proto"
+
+WorldInfo {
+  coordinateSystem "ENU"
+  randomSeed 12
+}
+Viewpoint {
+  orientation 0 1 0 1.5707963267948966
+  position 0 0 9
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+
+DEF TURTLEBOT TurtleBot3Burger {
+  translation 1.5 0 0
+  rotation 0 0 1 1.5707963267948966
+  encoderNoise 0.02
+  controller "<extern>"
+  controllerArgs [
+    ""
+  ]
+  extensionSlot [
+    Solid {
+      name "imu_link"
+    }
+    GPS {
+    }
+    InertialUnit {
+      name "inertial_unit"
+    }
+    RobotisLds01 {
+    }
+  ]
+}
+
+Robot {
+  name "ground_truth_supervisor"
+  controller "<extern>"
+  supervisor TRUE
+}
+Solid {
+  name "block_0"
+  translation 0.0 0.0 -0.05
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.75 0.75 0.72 roughness 1 metalness 0 }
+      geometry DEF B0 Box { size 5.1 5.1 0.1 }
+    }
+  ]
+  boundingObject USE B0
+}
+
+Solid {
+  name "block_1"
+  translation 0.0 -2.525 0.2
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.75 0.75 0.72 roughness 1 metalness 0 }
+      geometry DEF B1 Box { size 5.1 0.05 0.4 }
+    }
+  ]
+  boundingObject USE B1
+}
+
+Solid {
+  name "block_2"
+  translation 0.0 2.525 0.2
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.75 0.75 0.72 roughness 1 metalness 0 }
+      geometry DEF B2 Box { size 5.1 0.05 0.4 }
+    }
+  ]
+  boundingObject USE B2
+}
+
+Solid {
+  name "block_3"
+  translation -2.525 0.0 0.2
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.75 0.75 0.72 roughness 1 metalness 0 }
+      geometry DEF B3 Box { size 0.05 5.0 0.4 }
+    }
+  ]
+  boundingObject USE B3
+}
+
+Solid {
+  name "block_4"
+  translation 2.525 0.0 0.2
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.75 0.75 0.72 roughness 1 metalness 0 }
+      geometry DEF B4 Box { size 0.05 5.0 0.4 }
+    }
+  ]
+  boundingObject USE B4
+}
+
+Solid {
+  name "block_5"
+  translation -0.375 0.0 0.2
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.03 0.38 0.65 roughness 1 metalness 0 }
+      geometry DEF B5 Box { size 0.15 1.0 0.4 }
+    }
+  ]
+  boundingObject USE B5
+}
+
+Solid {
+  name "block_6"
+  translation -0.55 0.325 0.2
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.03 0.38 0.65 roughness 1 metalness 0 }
+      geometry DEF B6 Box { size 0.2 0.15 0.4 }
+    }
+  ]
+  boundingObject USE B6
+}
+
+Solid {
+  name "block_7"
+  translation -0.5 0.45 0.2
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.03 0.38 0.65 roughness 1 metalness 0 }
+      geometry DEF B7 Box { size 0.1 0.1 0.4 }
+    }
+  ]
+  boundingObject USE B7
+}
+
+Solid {
+  name "block_8"
+  translation -0.375 -0.55 0.2
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.03 0.38 0.65 roughness 1 metalness 0 }
+      geometry DEF B8 Box { size 0.55 0.1 0.4 }
+    }
+  ]
+  boundingObject USE B8
+}
+
+Solid {
+  name "block_9"
+  translation 0.375 0.525 0.2
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.03 0.38 0.65 roughness 1 metalness 0 }
+      geometry DEF B9 Box { size 0.55 0.15 0.4 }
+    }
+  ]
+  boundingObject USE B9
+}
+
+Solid {
+  name "block_10"
+  translation 0.575 0.25 0.2
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.03 0.38 0.65 roughness 1 metalness 0 }
+      geometry DEF B10 Box { size 0.15 0.4 0.4 }
+    }
+  ]
+  boundingObject USE B10
+}
+
+Solid {
+  name "block_11"
+  translation 0.375 -0.025 0.2
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.03 0.38 0.65 roughness 1 metalness 0 }
+      geometry DEF B11 Box { size 0.55 0.15 0.4 }
+    }
+  ]
+  boundingObject USE B11
+}
+
+Solid {
+  name "block_12"
+  translation 0.175 -0.275 0.2
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.03 0.38 0.65 roughness 1 metalness 0 }
+      geometry DEF B12 Box { size 0.15 0.35 0.4 }
+    }
+  ]
+  boundingObject USE B12
+}
+
+Solid {
+  name "block_13"
+  translation 0.375 -0.525 0.2
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.03 0.38 0.65 roughness 1 metalness 0 }
+      geometry DEF B13 Box { size 0.55 0.15 0.4 }
+    }
+  ]
+  boundingObject USE B13
+}
