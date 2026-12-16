@@ -1,0 +1,1 @@
+{"success": true, "navigation_success": true, "detail": "Nav2 status=4, error_code=0", "route": [[1.0, 0.9], [-0.8, 0.88], [-0.9, -0.9], [1.0, -0.9], [1.0, -0.38]], "arrival_radius_m": 0.3, "time_limit_s": 120.0, "arrival_seconds": [3.84, 15.936, 29.215999999, 42.432, 46.239999999999995], "elapsed_seconds": 48.416, "final_distance_m": 0.16805224516788897, "contact_steps": 0}
